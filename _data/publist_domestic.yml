@@ -1,3 +1,24 @@
+- title: "뉴스 입장 탐지를 위한 다중 에이전트 토"
+  authors: 김진우, 이다현, 박건우
+  link:
+    url: https://www.koreascience.kr/article/CFKO202630054037959.view
+    display: 한글 및 한국어 정보처리 학술대회 논문집, 2026.
+  highlight: 0
+
+- title: "세부 혐오 대상을 명시한 한국어 혐오 표현 데이터셋과 LLM 대상 편향 분석"
+  authors: 최종현, 박건우
+  link:
+    url: https://koreascience.kr/article/CFKO202630143218214.page?lang=ko
+    display: 한글 및 한국어 정보처리 학술대회 논문집, 2026.
+  highlight: 0
+
+- title: "국내 언론사의 AI 생성 이미지 활용 패턴에 대한 LLM 및 VLM 기반 정량 분석"
+  authors: 고경빈, 임하진, 박건우
+  link:
+    url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12864114
+    display: 한국언론학회 봄철 정기학술대회, 2026.
+  highlight: 0
+
 - title: "거대 언어 모델 양자화가 그룹 공정성에 미치는 영향: 혐오 탐지 중심으로"
   authors: 최종현, 김승배, 박건우
   link:

@@ -68,6 +68,13 @@
     display: "LREC-COLING, 2024."
   highlight: 0
 
+- title: "How Information Flows from the World to China"
+  authors: Yingdan Lu, Jack Schaefer, Kunwoo Park, Jungseock Joo, Jennifer Pan
+  link:
+    url: https://journals.sagepub.com/eprint/KRP9JZXXDFPZ9VAZCZ4Y/full
+    display: "The International Journal of Press/Politics, 2022."
+  highlight: 0
+
 - title: "A Data-Centric Contrastive Embedding Framework for Contextomized Quote Detection"
   authors: Seonyeong Song, Jiyoung Han, Kunwoo Park
   link:
@@ -94,13 +101,6 @@
   link:
     url: https://aclanthology.org/2023.findings-eacl.52/
     display: "EACL Findings, 2023."
-  highlight: 0
-
-- title: "How Information Flows from the World to China"
-  authors: Yingdan Lu, Jack Schaefer, Kunwoo Park, Jungseock Joo, Jennifer Pan
-  link:
-    url: https://journals.sagepub.com/eprint/KRP9JZXXDFPZ9VAZCZ4Y/full
-    display: "The International Journal of Press/Politics, 2022."
   highlight: 0
 
 - title: "Who Is Missing? Characterizing the Participation of Different Demographic Groups in a Korean Nationwide Daily Conversation Corpus"
